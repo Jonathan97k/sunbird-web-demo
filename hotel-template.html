@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hotel Details — Sunbird Tourism PLC</title>
+<title>Hotel Details | Sunbird Hotels &amp; Resorts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body id="hotel-template-page">
@@ -14,11 +14,9 @@
   <div class="nav-container">
     <a href="index.html" class="logo">
       <img src="images/Logo.jpg" alt="Sunbird Hotels & Resorts" class="logo-img">
-      <div style="display:flex; flex-direction:column; align-items:center;">
-        <span class="logo-text" style="font-weight:700; letter-spacing:1px;">
-          <span style="color:#0F3B20;">S</span><span style="color:#D32F2F;">U</span><span style="color:#F57C00;">N</span><span style="color:#1976D2;">B</span><span style="color:#FFFFFF; text-shadow:0 0 3px rgba(0,0,0,0.5);">I</span><span style="color:#81c784;">R</span><span style="color:#0F3B20;">D</span>
-        </span>
-        <span style="font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color:#888; margin-top:2px;">Hotels and Resorts</span>
+      <div class="brand-text">
+        <span class="brand-name">Sunbird</span>
+        <span class="brand-tag">Hotels &amp; Resorts</span>
       </div>
     </a>
     <ul class="nav-menu">
@@ -29,22 +27,22 @@
       <li><a href="contact.html">Contact</a></li>
       <li><a href="#" class="btn btn-primary" onclick="openModal('bookingModal'); return false;">Book Now</a></li>
     </ul>
-    <button class="hamburger"><span></span><span></span><span></span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<section class="page-hero" style="background: linear-gradient(135deg, #8B0000 0%, #3D0000 50%, #1A0000 100%); padding: 120px 0;">
+<section class="page-hero" style="background: linear-gradient(135deg, rgba(14,14,14,0.65) 0%, rgba(86,16,19,0.6) 100%), url('images/hero.jpg') center/cover no-repeat; padding: 130px 0 110px;">
   <div class="container">
+    <span class="eyebrow" style="color: var(--gold);"><svg class="icon-svg" style="width:14px;height:14px;vertical-align:-2px;margin-right:4px"><use href="#i-pin"/></svg><span data-hotel-city>Lilongwe</span>, Malawi</span>
     <h1 data-hotel-name>Sunbird Capital Hotel</h1>
-    <p style="margin-bottom: 14px;">📍 <span data-hotel-city>Lilongwe</span>, Malawi</p>
-    <div class="stars" style="font-size: 1.2rem; margin-bottom: 24px;">★★★★★</div>
-    <button class="btn btn-gold" onclick="openModal('bookingModal')" style="cursor:pointer;">Book This Hotel</button>
+    <div class="stars" style="font-size: 1.15rem; margin: 14px 0 26px; letter-spacing: 4px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    <button class="btn btn-gold" onclick="openModal('bookingModal')">Reserve This Hotel</button>
   </div>
 </section>
 
 <div class="breadcrumb">
   <div class="container">
-    <a href="index.html">Home</a> &raquo; <a href="hotels.html">Hotels</a> &raquo; <span data-hotel-name>Sunbird Capital Hotel</span>
+    <a href="index.html">Home</a><span class="sep">/</span><a href="hotels.html">Hotels</a><span class="sep">/</span><span data-hotel-name>Sunbird Capital Hotel</span>
   </div>
 </div>
 
@@ -52,28 +50,29 @@
   <div class="container">
     <div class="hotel-detail-grid">
       <div class="hotel-detail-left fade-in">
-        <h2>About <span data-hotel-name>Sunbird Capital Hotel</span></h2>
+        <span class="eyebrow">About the Property</span>
+        <h2>An <span data-hotel-name>icon</span> of Malawian Hospitality</h2>
         <div class="gold-divider" style="margin-left:0;"></div>
-        <p>Nestled in the heart of <span data-hotel-city>Lilongwe</span>, our property represents the pinnacle of Malawian hospitality. Elegantly appointed rooms, world-class dining, and a dedicated staff come together to create an unforgettable stay for both business and leisure travellers.</p>
-        <p>Every detail has been thoughtfully curated — from the locally-inspired interiors to the Olympic-sized swimming pool and verdant tropical gardens. Whether you're here for a day, a week, or longer, our promise remains the same: exceptional service with warmth only Malawi can offer.</p>
-        <p>Enjoy fine dining at our signature restaurant, unwind at the spa, or conduct business in our state-of-the-art conference facilities. At Sunbird, every moment is an opportunity to experience something extraordinary.</p>
+        <p>Set in the heart of <span data-hotel-city>Lilongwe</span>, the property represents the pinnacle of Malawian hospitality. Elegantly appointed rooms, signature dining and a dedicated team combine to deliver memorable stays for both business and leisure travellers.</p>
+        <p>Every detail has been thoughtfully considered, from locally inspired interiors and tropical gardens to an Olympic-sized swimming pool. Whether your visit is for a day, a week or longer, our promise remains constant: exceptional service delivered with the warmth that defines Malawi.</p>
+        <p>Enjoy fine dining at our signature restaurant, unwind at the spa, or convene business in our state-of-the-art conference facilities. At Sunbird, every moment is an invitation to experience something extraordinary.</p>
 
-        <h3 style="margin-top: 40px;">Amenities</h3>
+        <h3 style="margin-top: 48px;">Amenities</h3>
         <div class="gold-divider" style="margin-left:0;"></div>
         <div class="amenities-grid">
-          <div class="amenity-item"><span class="icon">📶</span>Free WiFi</div>
-          <div class="amenity-item"><span class="icon">🏊</span>Pool</div>
-          <div class="amenity-item"><span class="icon">🍽️</span>Restaurant</div>
-          <div class="amenity-item"><span class="icon">🍸</span>Bar</div>
-          <div class="amenity-item"><span class="icon">💪</span>Gym</div>
-          <div class="amenity-item"><span class="icon">📊</span>Conference</div>
-          <div class="amenity-item"><span class="icon">🅿️</span>Parking</div>
-          <div class="amenity-item"><span class="icon">💆</span>Spa</div>
-          <div class="amenity-item"><span class="icon">✈️</span>Airport Shuttle</div>
-          <div class="amenity-item"><span class="icon">🛎️</span>Room Service</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-wifi"/></svg>Free Wi-Fi</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-pool"/></svg>Swimming Pool</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-fork"/></svg>Restaurant</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-glass"/></svg>Bar &amp; Lounge</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-dumbbell"/></svg>Fitness Centre</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-conf"/></svg>Conference</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-parking"/></svg>Secure Parking</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-spa"/></svg>Spa</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-plane"/></svg>Airport Shuttle</div>
+          <div class="amenity-item"><svg class="icon icon-svg" aria-hidden="true"><use href="#i-bell"/></svg>Room Service</div>
         </div>
 
-        <h3 style="margin-top: 40px;">Gallery</h3>
+        <h3 style="margin-top: 48px;">Gallery</h3>
         <div class="gold-divider" style="margin-left:0;"></div>
         <div class="gallery-grid">
           <div style="background: url('images/img-20210923-wa01837279225462797015705.jpg') center/cover;"></div>
@@ -86,11 +85,11 @@
       </div>
 
       <aside class="booking-card fade-in">
-        <h3>Book Your Stay</h3>
+        <h3>Reserve Your Stay</h3>
         <div class="search-field"><label>Check-in</label><input type="date"></div>
         <div class="search-field"><label>Check-out</label><input type="date"></div>
         <div class="search-field"><label>Guests</label>
-          <input type="number" min="1" value="1" placeholder="Number of guests" required>
+          <input type="number" min="1" value="1" required>
         </div>
         <div class="search-field"><label>Room Type</label>
           <select>
@@ -102,47 +101,63 @@
         </div>
         <div class="price-display">
           <div class="price">From MWK 85,000</div>
-          <span>per night</span>
+          <span>per night, including breakfast</span>
         </div>
         <button class="btn btn-primary" style="width:100%;" onclick="openModal('bookingModal')">Check Availability</button>
-        <a href="#" class="whatsapp-link">💬 Or enquire via WhatsApp</a>
+        <a href="#" class="whatsapp-link"><svg class="icon-svg"><use href="#i-whatsapp"/></svg>Or enquire via WhatsApp</a>
       </aside>
     </div>
   </div>
 </section>
 
-<section style="background: var(--light);">
+<section style="background: var(--cream);">
   <div class="container">
+    <div style="text-align:center;"><span class="eyebrow fade-in">Accommodation</span></div>
     <h2 class="section-title fade-in">Our Rooms</h2>
     <div class="gold-divider"></div>
-    <p class="section-sub fade-in">Choose your perfect retreat</p>
+    <p class="section-sub fade-in">Choose the retreat that suits your stay.</p>
 
     <div class="rooms-grid">
       <div class="room-card fade-in">
         <div class="room-image" style="background: url('images/images (1).jpeg') center/cover;"></div>
         <div class="room-body">
           <h4>Standard Room</h4>
-          <div class="room-price">MWK 85,000 / night</div>
-          <div class="room-amenities">📶 🛏️ ☕ 📺</div>
-          <button class="btn btn-outline-primary" onclick="openModal('bookingModal')">Book Now</button>
+          <div class="room-price">From MWK 85,000 / night</div>
+          <div class="room-amenities">
+            <svg class="icon-svg" aria-label="Wi-Fi"><use href="#i-wifi"/></svg>
+            <svg class="icon-svg" aria-label="Bed"><use href="#i-bed"/></svg>
+            <svg class="icon-svg" aria-label="Coffee"><use href="#i-coffee"/></svg>
+            <svg class="icon-svg" aria-label="TV"><use href="#i-tv"/></svg>
+          </div>
+          <button class="btn btn-outline-primary" onclick="openModal('bookingModal')">Reserve</button>
         </div>
       </div>
       <div class="room-card fade-in">
         <div class="room-image" style="background: url('images/room-1.jpg') center/cover;"></div>
         <div class="room-body">
           <h4>Deluxe Room</h4>
-          <div class="room-price">MWK 130,000 / night</div>
-          <div class="room-amenities">📶 🛏️ ☕ 🛁</div>
-          <button class="btn btn-outline-primary" onclick="openModal('bookingModal')">Book Now</button>
+          <div class="room-price">From MWK 130,000 / night</div>
+          <div class="room-amenities">
+            <svg class="icon-svg"><use href="#i-wifi"/></svg>
+            <svg class="icon-svg"><use href="#i-bed"/></svg>
+            <svg class="icon-svg"><use href="#i-coffee"/></svg>
+            <svg class="icon-svg"><use href="#i-bath"/></svg>
+          </div>
+          <button class="btn btn-outline-primary" onclick="openModal('bookingModal')">Reserve</button>
         </div>
       </div>
       <div class="room-card fade-in">
         <div class="room-image" style="background: url('images/images (3).jpeg') center/cover;"></div>
         <div class="room-body">
           <h4>Suite</h4>
-          <div class="room-price">MWK 220,000 / night</div>
-          <div class="room-amenities">📶 🛋️ 🥂 🛁</div>
-          <button class="btn btn-outline-primary" onclick="openModal('bookingModal')">Book Now</button>
+          <div class="room-price">From MWK 220,000 / night</div>
+          <div class="room-amenities">
+            <svg class="icon-svg"><use href="#i-wifi"/></svg>
+            <svg class="icon-svg"><use href="#i-bed"/></svg>
+            <svg class="icon-svg"><use href="#i-glass"/></svg>
+            <svg class="icon-svg"><use href="#i-bath"/></svg>
+          </div>
+          <button class="btn btn-outline-primary" onclick="openModal('bookingModal')">Reserve</button>
         </div>
       </div>
     </div>
@@ -151,20 +166,21 @@
 
 <section class="map-section">
   <div class="container">
+    <div style="text-align:center;"><span class="eyebrow fade-in">Find Us</span></div>
     <h2 class="section-title fade-in">Location</h2>
     <div class="gold-divider"></div>
     <div class="map-embed fade-in" id="hotel-map-container" style="display:flex; flex-direction:column;">
       <div style="flex-grow: 1; width: 100%; position: relative;">
         <iframe id="hotel-gmap" src="" width="100%" height="100%" style="border:0; position:absolute; top:0; left:0;" allowfullscreen="" loading="lazy"></iframe>
       </div>
-      <div style="background:#fff; padding: 16px; text-align:center; border-top: 1px solid #eaeaea;">
-        <a id="hotel-directions-btn" href="#" target="_blank" class="btn btn-outline-primary" style="font-weight: 600;">
-          📍 Get Full Directions on Google Maps
+      <div style="background:#fff; padding: 14px; text-align:center; border-top: 1px solid var(--line);">
+        <a id="hotel-directions-btn" href="#" target="_blank" class="btn btn-outline-primary" style="font-size:0.85rem;">
+          <svg class="icon-svg"><use href="#i-pin"/></svg>Get Directions on Google Maps
         </a>
       </div>
     </div>
-    <p style="text-align: center; margin-top: 20px; color: var(--gray);">
-      Capital Hill, City Centre, <span data-hotel-city>Lilongwe</span>, Malawi
+    <p style="text-align: center; margin-top: 22px; color: var(--gray-1); font-size: 0.92rem;">
+      <span data-hotel-city>Lilongwe</span>, Malawi
     </p>
   </div>
 </section>
@@ -172,11 +188,11 @@
 <!-- BOOKING MODAL -->
 <div class="modal-overlay" id="bookingModal">
   <div class="modal">
-    <button class="modal-close" onclick="closeModal('bookingModal')">×</button>
-    <h2>Complete Your Booking</h2>
-    <p class="modal-sub"><span data-hotel-name>Sunbird Capital Hotel</span> — Deluxe Room</p>
+    <button class="modal-close" onclick="closeModal('bookingModal')" aria-label="Close">&times;</button>
+    <h2>Complete Your Reservation</h2>
+    <p class="modal-sub"><span data-hotel-name>Sunbird Capital Hotel</span> &middot; Deluxe Room</p>
 
-    <form onsubmit="fakeSubmit(event, 'Booking confirmed! Your reservation reference will be emailed shortly.'); closeModal('bookingModal'); return false;">
+    <form onsubmit="fakeSubmit(event); return false;">
       <div class="form-group">
         <label>Full Name</label>
         <input type="text" required placeholder="John Banda">
@@ -193,9 +209,9 @@
       <div class="form-group">
         <label>Payment Method</label>
         <div class="payment-methods">
-          <button type="button" class="pay-btn active" data-pay="card">💳 Card</button>
-          <button type="button" class="pay-btn" data-pay="airtel">📱 Airtel Money</button>
-          <button type="button" class="pay-btn" data-pay="tnm">📱 TNM Mpamba</button>
+          <button type="button" class="pay-btn active" data-pay="card"><svg><use href="#i-card"/></svg>Card</button>
+          <button type="button" class="pay-btn" data-pay="airtel"><svg><use href="#i-mobile"/></svg>Airtel Money</button>
+          <button type="button" class="pay-btn" data-pay="tnm"><svg><use href="#i-mobile"/></svg>TNM Mpamba</button>
         </div>
 
         <div class="payment-detail" id="pay-card">
@@ -207,23 +223,23 @@
         </div>
 
         <div class="payment-detail hidden" id="pay-airtel">
-          <div class="form-group"><label>Enter your Airtel Money number</label><input type="tel" placeholder="+265 999 123 456"></div>
-          <p>📲 You will receive a payment prompt on your phone to confirm.</p>
+          <div class="form-group"><label>Airtel Money Number</label><input type="tel" placeholder="+265 999 123 456"></div>
+          <p>You will receive a payment prompt on your phone to confirm.</p>
         </div>
 
         <div class="payment-detail hidden" id="pay-tnm">
-          <div class="form-group"><label>Enter your TNM Mpamba number</label><input type="tel" placeholder="+265 888 123 456"></div>
-          <p>📲 You will receive a payment prompt on your phone to confirm.</p>
+          <div class="form-group"><label>TNM Mpamba Number</label><input type="tel" placeholder="+265 888 123 456"></div>
+          <p>You will receive a payment prompt on your phone to confirm.</p>
         </div>
       </div>
 
       <div class="modal-total">
-        <span>Total (2 nights)</span>
+        <span>Total &middot; 2 nights</span>
         <span style="color: var(--primary);">MWK 260,000</span>
       </div>
 
-      <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Booking</button>
-      <p class="paychangu-note">🔒 Powered by <strong>Paychangu</strong> — Secure Payment Gateway</p>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Reservation</button>
+      <p class="paychangu-note">Secured by <strong>Paychangu</strong> &middot; Trusted Payment Gateway</p>
     </form>
   </div>
 </div>
@@ -232,17 +248,19 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <div class="logo" style="margin-bottom: 20px;">
-          <img src="images/Logo.jpg" alt="Sunbird Hotels & Resorts" class="logo-img">
-      <div style="display:flex; flex-direction:column; align-items:center;">
-        <span class="logo-text" style="font-weight:700; letter-spacing:1px;">
-          <span style="color:#0F3B20;">S</span><span style="color:#D32F2F;">U</span><span style="color:#F57C00;">N</span><span style="color:#1976D2;">B</span><span style="color:#FFFFFF; text-shadow:0 0 3px rgba(0,0,0,0.5);">I</span><span style="color:#81c784;">R</span><span style="color:#0F3B20;">D</span>
-        </span>
-        <span style="font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color:#888; margin-top:2px;">Hotels and Resorts</span>
-      </div>
+        <div class="logo footer-brand">
+          <img src="images/Logo.jpg" alt="Sunbird" class="logo-img">
+          <div class="brand-text">
+            <span class="brand-name">Sunbird</span>
+            <span class="brand-tag">Hotels &amp; Resorts</span>
+          </div>
         </div>
-        <p>Malawi's premier hospitality group.</p>
-        <div class="socials"><a href="#">f</a><a href="#">𝕏</a><a href="#">◉</a></div>
+        <p>Malawi's premier hospitality group, operating nine landmark hotels and resorts across the Warm Heart of Africa.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg class="icon-svg"><use href="#i-fb"/></svg></a>
+          <a href="#" aria-label="X"><svg class="icon-svg"><use href="#i-x"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg class="icon-svg"><use href="#i-ig"/></svg></a>
+        </div>
       </div>
       <div class="footer-col">
         <h4>Our Hotels</h4>
@@ -269,19 +287,20 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
-        <p>📞 0111 773 388</p>
-        <p>✉ centralres@sunbirdmalawi.com</p>
-        <p>📍 28 Glyn Jones Road, Blantyre</p>
+        <h4>Central Reservations</h4>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-phone"/></svg><span>0111 773 388<br>0885 996 521</span></div>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-mail"/></svg><a href="mailto:centralres@sunbirdmalawi.com">centralres@sunbirdmalawi.com</a></div>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-pin"/></svg><span>28 Glyn Jones Road<br>Blantyre, Malawi</span></div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Sunbird Tourism PLC. All rights reserved. | Website by <a href="#" class="velox">Velox Technologies</a></p>
+      <p>&copy; 2026 Sunbird Tourism PLC. All rights reserved.</p>
+      <p>Designed and developed by <a href="mailto:veloxtech.mw@gmail.com" class="velox">Velox Technologies</a></p>
     </div>
   </div>
 </footer>
 
-<button class="back-to-top">↑</button>
+<button class="back-to-top" aria-label="Back to top"><svg class="icon-svg" style="transform:rotate(180deg)"><use href="#i-arrow-down"/></svg></button>
 <script src="api.js"></script>
 <script src="main.js"></script>
 </body>

@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Hotels — Sunbird Tourism PLC</title>
+<title>Our Hotels &amp; Resorts | Sunbird Hotels &amp; Resorts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,11 +14,9 @@
   <div class="nav-container">
     <a href="index.html" class="logo">
       <img src="images/Logo.jpg" alt="Sunbird Hotels & Resorts" class="logo-img">
-      <div style="display:flex; flex-direction:column; align-items:center;">
-        <span class="logo-text" style="font-weight:700; letter-spacing:1px;">
-          <span style="color:#0F3B20;">S</span><span style="color:#D32F2F;">U</span><span style="color:#F57C00;">N</span><span style="color:#1976D2;">B</span><span style="color:#FFFFFF; text-shadow:0 0 3px rgba(0,0,0,0.5);">I</span><span style="color:#81c784;">R</span><span style="color:#0F3B20;">D</span>
-        </span>
-        <span style="font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color:#888; margin-top:2px;">Hotels and Resorts</span>
+      <div class="brand-text">
+        <span class="brand-name">Sunbird</span>
+        <span class="brand-tag">Hotels &amp; Resorts</span>
       </div>
     </a>
     <ul class="nav-menu">
@@ -29,15 +27,15 @@
       <li><a href="contact.html">Contact</a></li>
       <li><a href="book.html" class="btn btn-primary">Book Now</a></li>
     </ul>
-    <button class="hamburger"><span></span><span></span><span></span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<section class="page-hero" style="background: linear-gradient(135deg, rgba(139,0,0,0.85) 0%, rgba(61,0,0,0.8) 100%), url('images/images (8).jpeg') center/cover no-repeat;">
+<section class="page-hero" style="background: linear-gradient(135deg, rgba(14,14,14,0.65) 0%, rgba(86,16,19,0.6) 100%), url('images/images (8).jpeg') center/cover no-repeat;">
   <div class="container">
-    <h1>Our Hotels &amp; Resorts</h1>
-    <p>Nine exceptional properties across Malawi</p>
-    <p style="max-width: 700px; margin: 16px auto 0; font-size: 1.05rem; opacity: 0.85;">Whether you seek the vibrant energy of the city, the serene breeze of Lake Malawi, or the refreshing air of the Zomba Plateau, our diverse portfolio offers world-class comfort infused with genuine Malawian hospitality.</p>
+    <span class="eyebrow" style="color: var(--gold);">Our Properties</span>
+    <h1>Hotels &amp; Resorts Across Malawi</h1>
+    <p>Whether you seek the energy of the city, the calm of Lake Malawi, or the refreshing air of the Zomba Plateau, our portfolio offers world-class comfort with the warmth that defines Malawian hospitality.</p>
   </div>
 </section>
 
@@ -61,7 +59,7 @@
       </div>
     </div>
 
-    <div id="no-results-msg" style="display:none; text-align:center; padding: 40px; color: var(--gray); font-size: 1.2rem;">No properties found for the selected combination. Please adjust your filters.</div>
+    <div id="no-results-msg" style="display:none; text-align:center; padding: 40px; color: var(--gray-1); font-size: 1.05rem;">No properties match the selected filters. Please adjust your selection.</div>
     <div class="hotels-grid" id="hotels-grid-all"></div>
   </div>
 </section>
@@ -70,17 +68,19 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <div class="logo" style="margin-bottom: 20px;">
-          <img src="images/Logo.jpg" alt="Sunbird Hotels & Resorts" class="logo-img">
-      <div style="display:flex; flex-direction:column; align-items:center;">
-        <span class="logo-text" style="font-weight:700; letter-spacing:1px;">
-          <span style="color:#0F3B20;">S</span><span style="color:#D32F2F;">U</span><span style="color:#F57C00;">N</span><span style="color:#1976D2;">B</span><span style="color:#FFFFFF; text-shadow:0 0 3px rgba(0,0,0,0.5);">I</span><span style="color:#81c784;">R</span><span style="color:#0F3B20;">D</span>
-        </span>
-        <span style="font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color:#888; margin-top:2px;">Hotels and Resorts</span>
-      </div>
+        <div class="logo footer-brand">
+          <img src="images/Logo.jpg" alt="Sunbird" class="logo-img">
+          <div class="brand-text">
+            <span class="brand-name">Sunbird</span>
+            <span class="brand-tag">Hotels &amp; Resorts</span>
+          </div>
         </div>
-        <p>Malawi's premier hospitality group.</p>
-        <div class="socials"><a href="#">f</a><a href="#">𝕏</a><a href="#">◉</a></div>
+        <p>Malawi's premier hospitality group, operating nine landmark hotels and resorts across the Warm Heart of Africa.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg class="icon-svg"><use href="#i-fb"/></svg></a>
+          <a href="#" aria-label="X"><svg class="icon-svg"><use href="#i-x"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg class="icon-svg"><use href="#i-ig"/></svg></a>
+        </div>
       </div>
       <div class="footer-col">
         <h4>Our Hotels</h4>
@@ -107,19 +107,20 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
-        <p>📞 0111 773 388</p>
-        <p>✉ centralres@sunbirdmalawi.com</p>
-        <p>📍 28 Glyn Jones Road, Blantyre</p>
+        <h4>Central Reservations</h4>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-phone"/></svg><span>0111 773 388<br>0885 996 521</span></div>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-mail"/></svg><a href="mailto:centralres@sunbirdmalawi.com">centralres@sunbirdmalawi.com</a></div>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-pin"/></svg><span>28 Glyn Jones Road<br>Blantyre, Malawi</span></div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Sunbird Tourism PLC. All rights reserved. | Website by <a href="#" class="velox">Velox Technologies</a></p>
+      <p>&copy; 2026 Sunbird Tourism PLC. All rights reserved.</p>
+      <p>Designed and developed by <a href="mailto:veloxtech.mw@gmail.com" class="velox">Velox Technologies</a></p>
     </div>
   </div>
 </footer>
 
-<button class="back-to-top">↑</button>
+<button class="back-to-top" aria-label="Back to top"><svg class="icon-svg" style="transform:rotate(180deg)"><use href="#i-arrow-down"/></svg></button>
 <script src="api.js"></script>
 <script src="main.js"></script>
 </body>
