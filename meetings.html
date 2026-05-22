@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Meetings &amp; Events — Sunbird Tourism PLC</title>
+<title>Meetings &amp; Events | Sunbird Hotels &amp; Resorts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,11 +14,9 @@
   <div class="nav-container">
     <a href="index.html" class="logo">
       <img src="images/Logo.jpg" alt="Sunbird Hotels & Resorts" class="logo-img">
-      <div style="display:flex; flex-direction:column; align-items:center;">
-        <span class="logo-text" style="font-weight:700; letter-spacing:1px;">
-          <span style="color:#0F3B20;">S</span><span style="color:#D32F2F;">U</span><span style="color:#F57C00;">N</span><span style="color:#1976D2;">B</span><span style="color:#FFFFFF; text-shadow:0 0 3px rgba(0,0,0,0.5);">I</span><span style="color:#81c784;">R</span><span style="color:#0F3B20;">D</span>
-        </span>
-        <span style="font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color:#888; margin-top:2px;">Hotels and Resorts</span>
+      <div class="brand-text">
+        <span class="brand-name">Sunbird</span>
+        <span class="brand-tag">Hotels &amp; Resorts</span>
       </div>
     </a>
     <ul class="nav-menu">
@@ -29,32 +27,34 @@
       <li><a href="contact.html">Contact</a></li>
       <li><a href="book.html" class="btn btn-primary">Book Now</a></li>
     </ul>
-    <button class="hamburger"><span></span><span></span><span></span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<section class="page-hero" style="background: linear-gradient(135deg, rgba(139,0,0,0.85) 0%, rgba(61,0,0,0.8) 100%), url('images/Caucus.jpg') center/cover no-repeat;">
+<section class="page-hero" style="background: linear-gradient(135deg, rgba(14,14,14,0.7) 0%, rgba(86,16,19,0.65) 100%), url('images/Caucus.jpg') center/cover no-repeat;">
   <div class="container">
+    <span class="eyebrow" style="color: var(--gold);">Conference &amp; Events</span>
     <h1>Meetings &amp; Events</h1>
-    <p>Malawi's most prestigious venues for business and celebration</p>
+    <p>Malawi's most prestigious venues for business, conferences and celebrations.</p>
   </div>
 </section>
 
 <section>
   <div class="container">
-    <p style="text-align:center; max-width: 800px; margin: 0 auto 60px; font-size: 1.1rem; color: var(--gray);" class="fade-in">
-      Sunbird Tourism PLC offers Malawi's most prestigious event spaces, from intimate boardrooms to grand ballrooms capable of hosting 500+ delegates. Every event is supported by our dedicated coordinators, seamless catering, and signature Sunbird hospitality.
+    <p style="text-align:center; max-width: 760px; margin: 0 auto 60px; font-size: 1.05rem; color: var(--gray-1); line-height: 1.8;" class="fade-in">
+      Sunbird offers a portfolio of distinguished event spaces, from intimate boardrooms to grand ballrooms accommodating five hundred delegates. Every gathering is supported by dedicated coordinators, polished catering and the signature Sunbird standard of service.
     </p>
 
-    <h2 class="section-title fade-in">Our Venues</h2>
+    <div style="text-align:center;"><span class="eyebrow fade-in">Our Venues</span></div>
+    <h2 class="section-title fade-in">A Venue for Every Occasion</h2>
     <div class="gold-divider"></div>
 
-    <div class="venue-cards">
+    <div class="venue-cards" style="margin-top: 40px;">
       <div class="venue-card fade-in">
         <div class="venue-img" style="background: url('images/sunbird-mount-soche.jpg') center/cover no-repeat;"></div>
         <div class="venue-body">
           <h3>The Grand Ballroom</h3>
-          <div class="cap">CAPACITY: 500</div>
+          <div class="cap">CAPACITY &middot; 500</div>
           <div class="prop">Sunbird Mount Soche, Blantyre</div>
         </div>
       </div>
@@ -62,15 +62,15 @@
         <div class="venue-img" style="background: url('images/Caucus.jpg') center/cover no-repeat;"></div>
         <div class="venue-body">
           <h3>The Boardroom Suite</h3>
-          <div class="cap">CAPACITY: 20</div>
-          <div class="prop">Available at multiple properties</div>
+          <div class="cap">CAPACITY &middot; 20</div>
+          <div class="prop">Available across multiple properties</div>
         </div>
       </div>
       <div class="venue-card fade-in">
         <div class="venue-img" style="background: url('images/img-20210923-wa01837279225462797015705.jpg') center/cover no-repeat;"></div>
         <div class="venue-body">
           <h3>The Conference Centre</h3>
-          <div class="cap">CAPACITY: 200</div>
+          <div class="cap">CAPACITY &middot; 200</div>
           <div class="prop">Sunbird Capital Hotel, Lilongwe</div>
         </div>
       </div>
@@ -78,34 +78,36 @@
         <div class="venue-img" style="background: url('images/2.jpg') center/cover no-repeat;"></div>
         <div class="venue-body">
           <h3>Garden &amp; Outdoor Venues</h3>
-          <div class="cap">CAPACITY: 300+</div>
+          <div class="cap">CAPACITY &middot; 300+</div>
           <div class="prop">Lakeside properties</div>
         </div>
       </div>
     </div>
 
     <div class="features-list fade-in">
-      <h3>Every event includes</h3>
+      <span class="eyebrow">Inclusions</span>
+      <h3>Every Event Includes</h3>
       <div class="gold-divider" style="margin-left:0;"></div>
       <ul>
-        <li>State-of-the-art AV equipment</li>
-        <li>High-speed conference WiFi</li>
+        <li>State-of-the-art audio-visual equipment</li>
+        <li>High-speed conference Wi-Fi</li>
         <li>Professional catering and bar service</li>
-        <li>Dedicated events coordinator</li>
+        <li>Dedicated event coordinator</li>
         <li>Accommodation packages for delegates</li>
-        <li>Airport transfers available</li>
+        <li>Airport transfers on request</li>
       </ul>
     </div>
 
-    <h2 class="section-title fade-in">Enquire Now</h2>
+    <div style="text-align:center;"><span class="eyebrow fade-in">Plan Your Event</span></div>
+    <h2 class="section-title fade-in">Submit an Enquiry</h2>
     <div class="gold-divider"></div>
 
-    <form class="fade-in" style="max-width: 720px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.06);"
-      onsubmit="fakeSubmit(event, 'Thank you for your enquiry. Our events team will contact you within 24 hours.')">
+    <form class="fade-in" style="max-width: 720px; margin: 30px auto 0; background: #fff; padding: 44px; border-radius: var(--radius); box-shadow: var(--shadow-sm); border: 1px solid var(--line);"
+      onsubmit="fakeSubmit(event, 'Thank you for your enquiry. Our events team will be in touch within 24 hours.')">
       <div class="form-group">
         <label>Event Type</label>
         <select required>
-          <option value="">Select event type...</option>
+          <option value="">Select event type</option>
           <option>Conference</option>
           <option>Wedding</option>
           <option>Corporate Dinner</option>
@@ -129,17 +131,17 @@
       </div>
       <div class="form-group">
         <label>Full Name</label>
-        <input type="text" required>
+        <input type="text" required placeholder="Your name">
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
-        <div class="form-group"><label>Email</label><input type="email" required></div>
+        <div class="form-group"><label>Email</label><input type="email" required placeholder="you@example.com"></div>
         <div class="form-group"><label>Phone</label><input type="tel" required value="+265 "></div>
       </div>
       <div class="form-group">
         <label>Special Requirements</label>
         <textarea rows="4" placeholder="Dietary needs, AV setup, accommodation requirements..."></textarea>
       </div>
-      <button type="submit" class="btn btn-primary" style="width:100%;">Send Enquiry</button>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Submit Enquiry</button>
     </form>
   </div>
 </section>
@@ -148,17 +150,19 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <div class="logo" style="margin-bottom: 20px;">
-          <img src="images/Logo.jpg" alt="Sunbird Hotels & Resorts" class="logo-img">
-      <div style="display:flex; flex-direction:column; align-items:center;">
-        <span class="logo-text" style="font-weight:700; letter-spacing:1px;">
-          <span style="color:#0F3B20;">S</span><span style="color:#D32F2F;">U</span><span style="color:#F57C00;">N</span><span style="color:#1976D2;">B</span><span style="color:#FFFFFF; text-shadow:0 0 3px rgba(0,0,0,0.5);">I</span><span style="color:#81c784;">R</span><span style="color:#0F3B20;">D</span>
-        </span>
-        <span style="font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color:#888; margin-top:2px;">Hotels and Resorts</span>
-      </div>
+        <div class="logo footer-brand">
+          <img src="images/Logo.jpg" alt="Sunbird" class="logo-img">
+          <div class="brand-text">
+            <span class="brand-name">Sunbird</span>
+            <span class="brand-tag">Hotels &amp; Resorts</span>
+          </div>
         </div>
-        <p>Malawi's premier hospitality group.</p>
-        <div class="socials"><a href="#">f</a><a href="#">𝕏</a><a href="#">◉</a></div>
+        <p>Malawi's premier hospitality group, operating nine landmark hotels and resorts across the Warm Heart of Africa.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg class="icon-svg"><use href="#i-fb"/></svg></a>
+          <a href="#" aria-label="X"><svg class="icon-svg"><use href="#i-x"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg class="icon-svg"><use href="#i-ig"/></svg></a>
+        </div>
       </div>
       <div class="footer-col">
         <h4>Our Hotels</h4>
@@ -185,19 +189,20 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
-        <p>📞 0111 773 388</p>
-        <p>✉ centralres@sunbirdmalawi.com</p>
-        <p>📍 28 Glyn Jones Road, Blantyre</p>
+        <h4>Central Reservations</h4>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-phone"/></svg><span>0111 773 388<br>0885 996 521</span></div>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-mail"/></svg><a href="mailto:centralres@sunbirdmalawi.com">centralres@sunbirdmalawi.com</a></div>
+        <div class="footer-contact-line"><svg class="icon-svg"><use href="#i-pin"/></svg><span>28 Glyn Jones Road<br>Blantyre, Malawi</span></div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Sunbird Tourism PLC. All rights reserved. | Website by <a href="#" class="velox">Velox Technologies</a></p>
+      <p>&copy; 2026 Sunbird Tourism PLC. All rights reserved.</p>
+      <p>Designed and developed by <a href="mailto:veloxtech.mw@gmail.com" class="velox">Velox Technologies</a></p>
     </div>
   </div>
 </footer>
 
-<button class="back-to-top">↑</button>
+<button class="back-to-top" aria-label="Back to top"><svg class="icon-svg" style="transform:rotate(180deg)"><use href="#i-arrow-down"/></svg></button>
 <script src="api.js"></script>
 <script src="main.js"></script>
 </body>

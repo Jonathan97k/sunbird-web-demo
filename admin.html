@@ -125,7 +125,11 @@
 <body>
     <div id='login-page'>
         <div class='login-card'>
-            <h2>Sunbird PMS</h2>
+            <div style='display:flex; flex-direction:column; align-items:center; gap:8px; margin-bottom: 8px;'>
+                <div style='font-family: "Playfair Display", serif; font-size: 1.6rem; font-weight: 700; letter-spacing: 0.18em; color: var(--primary-red); text-transform: uppercase;'>Sunbird</div>
+                <div style='font-size: 0.7rem; letter-spacing: 0.3em; color: #888; text-transform: uppercase;'>Property Management</div>
+            </div>
+            <h2 style='font-size: 1rem; font-weight: 500; color: var(--text-secondary); margin-bottom: 28px; letter-spacing: 0.04em;'>Staff Sign-In</h2>
             <form onsubmit='return handleLogin(event)'>
                 <div class='form-group'>
                     <label>Email</label>
@@ -133,7 +137,7 @@
                 </div>
                 <div class='form-group'>
                     <label>Password</label>
-                    <input type='password' required placeholder='��������'>
+                    <input type='password' required placeholder='&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;'>
                 </div>
                 <button type='submit' class='btn btn-primary'>Login</button>
             </form>
